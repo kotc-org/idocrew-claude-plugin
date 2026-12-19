@@ -1,0 +1,17 @@
+{
+  "name": "idocrew",
+  "displayName": "I Do Crew",
+  "version": "1.1.0",
+  "description": "Review your I Do Crew wedding profile, vendor recommendations, matches, approved conversations, notifications, and wedding summary with read-only MCP tools.",
+  "logo": "./assets/icon.png",
+  "suggestedPrompts": [
+    "Summarize my wedding preferences and vendor match status.",
+    "Show five recommended photographers within a $5,000 budget.",
+    "Summarize the latest messages from my approved florist match."
+  ],
+  "author": {
+    "name": "King of the Curve",
+    "url": "https://idocrew3.web.app"
+  },
+  "homepage": "https://idocrew-connectors-85059751688.us-east1.run.app/connectors"
+}

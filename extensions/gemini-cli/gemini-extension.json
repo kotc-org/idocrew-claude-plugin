@@ -1,0 +1,11 @@
+{
+  "name": "idocrew",
+  "version": "1.1.0",
+  "description": "Review your I Do Crew wedding preferences, vendor recommendations, matches, approved conversations, and notifications with read-only MCP tools.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "idocrew": {
+      "httpUrl": "https://idocrew-connectors-85059751688.us-east1.run.app/api/mcp"
+    }
+  }
+}
