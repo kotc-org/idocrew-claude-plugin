@@ -87,7 +87,7 @@ function checkSkill(rel, expectedName) {
   check(existsSync(abs), `${rel} is missing`);
   if (!existsSync(abs)) return;
   const text = readFileSync(abs, 'utf8');
-  const fm = text.match(/^---\n([\s\S]*?)\n---\n/);
+  const fm = text.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
   check(Boolean(fm), `${rel}: missing YAML frontmatter`);
   if (!fm) return;
   const name = fm[1].match(/^name:\s*(.+)$/m);
